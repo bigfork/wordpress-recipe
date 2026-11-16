@@ -34,7 +34,7 @@
     "wp-plugin/duplicate-post": "^4",
     "wp-plugin/simple-page-ordering": "^2",
     "wp-plugin/slim-seo": "^4",
-    "wp-plugin/wordfence": "^8",
+    "wp-plugin/wordfence": "^9",
     "wpengine/advanced-custom-fields-pro": "^6"
   },
   "require-dev": {
