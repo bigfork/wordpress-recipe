@@ -177,3 +177,6 @@ remove_action('wp_head', 'wp_oembed_add_discovery_links', 10);
 
 // Disable REST API link in HTTP headers
 remove_action('template_redirect', 'rest_output_link_header', 11, 0);
+
+// Disable the /random/ URL endpoint
+add_filter('wp_enable_random_content_redirect', '__return_false');
