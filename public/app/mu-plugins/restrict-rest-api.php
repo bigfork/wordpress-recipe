@@ -28,6 +28,7 @@ function get_public_namespaces(): array
         // 'oembed/1.0',        // allow other sites to embed this site's content
         // 'contact-form-7/v1', // allow logged-out contact form submissions
         // 'wc/store/v1',       // allow the WooCommerce Store API (headless cart etc.)
+        'wordfence/v1',
     ];
 
     return apply_filters('bigfork/rest_api_public_namespaces', $namespaces);
